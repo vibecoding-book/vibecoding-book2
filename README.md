@@ -42,7 +42,7 @@ AI 도구와 호스팅 서비스는 버튼 이름, 메뉴 위치, 가격이 자�
 | 3 | [part3.zip](examples/part3.zip) | 가짜 영수증·카드 문자 그림과 정답표(`fixtures/`) + 나눠 쓰기 묶음(`share/`) |
 | 4 | [part4.zip](examples/part4.zip) | 실시간 퀴즈 파티 완성본 + Cloudflare 배포 설정 |
 | 5 | [part5.zip](examples/part5.zip) | 아침 공고 알림의 가짜 응답 이틀 치·API 명세·예제 조건(`morning-notice/`) + 3장 정답표(`answer/`) |
-| 6 | [part6.zip](examples/part6.zip) | 실습 글 「하루 10분 걷기가 바꾼 것들」(`input/walk.txt`) |
+| 6 | [part6.zip](examples/part6.zip) | 실습 글 「하루 10분 걷기가 바꾼 것들」(`input/walk.txt`)과 6장 반복 실행에 쓰는 짧은 글(`input/water.txt`) |
 | 7 | [part7.zip](examples/part7.zip) | 하루 한 문장 영어 완성본(웹과 안드로이드 소스, 문장 데이터) + 구글 플레이 결제 플러그인 |
 
 ### 받기 전에 알아 둘 것
